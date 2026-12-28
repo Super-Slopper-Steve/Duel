@@ -1,1 +1,1 @@
-https://ed-slopper.github.io/saber/new/
+https://super-slopper-steve.github.io/Duel/
